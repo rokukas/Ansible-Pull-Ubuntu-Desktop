@@ -25,6 +25,7 @@ roles/
   snap_packages/                  # Configured Snap packages (defaults + tasks)
   ghostwriter/tasks/main.yml      # Ghostwriter package from Ubuntu Universe
   yazi/tasks/main.yml             # Yazi repository, package, and previews
+  zed/tasks/main.yml              # Zed editor for the desktop user
   ulauncher/tasks/main.yml        # Ulauncher PPA and package
   applications/tasks/main.yml     # Other applications and app-specific setup
   os_configuration/tasks/main.yml # Per-user shell and command configuration
@@ -34,6 +35,6 @@ Add related tasks to the existing role. Create another role when a group of
 tasks has its own clear responsibility or needs to be enabled independently.
 
 Applications configured here include Keeper Security (Snap), Ghostwriter (from
-Ubuntu Universe), Yazi, Ulauncher, Ghostty, FSearch, auto-cpufreq, Atuin, and
-JetBrains Mono Nerd Font. Terraform is installed from HashiCorp's architecture-
-scoped APT repository.
+Ubuntu Universe), Yazi, Zed, Ulauncher, Ghostty, FSearch, auto-cpufreq, Atuin,
+and JetBrains Mono Nerd Font. Terraform is installed from HashiCorp's
+architecture-scoped APT repository.

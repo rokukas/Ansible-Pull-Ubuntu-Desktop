@@ -16,6 +16,7 @@
         - snap_packages
     - ghostwriter
     - yazi
+    - zed
     # - ulauncher
     - applications
     - os_configuration

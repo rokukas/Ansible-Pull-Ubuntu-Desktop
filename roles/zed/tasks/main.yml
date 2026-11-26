@@ -1,0 +1,19 @@
+---
+- name: Download Zed install script
+  ansible.builtin.get_url:
+    url: https://zed.dev/install.sh
+    dest: /tmp/zed-install.sh
+    mode: '0755'
+
+- name: Install Zed for the desktop user
+  ansible.builtin.command:
+    cmd: /bin/sh /tmp/zed-install.sh
+    creates: "{{ desktop_home }}/.local/bin/zed"
+  become_user: "{{ desktop_user }}"
+  environment:
+    HOME: "{{ desktop_home }}"
+
+- name: Remove Zed install script
+  ansible.builtin.file:
+    path: /tmp/zed-install.sh
+    state: absent
