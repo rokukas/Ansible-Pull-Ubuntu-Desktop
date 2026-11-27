@@ -14,6 +14,9 @@
     - role: snap_packages
       tags:
         - snap_packages
+    - role: flatpak_apps
+      tags:
+        - flatpak_apps
     - ghostwriter
     - yazi
     - zed

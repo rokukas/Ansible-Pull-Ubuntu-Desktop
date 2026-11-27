@@ -23,6 +23,7 @@ roles/
   system_packages/tasks/main.yml  # Base packages and Ubuntu components
   terraform/tasks/main.yml       # HashiCorp APT source and Terraform
   snap_packages/                  # Configured Snap packages (defaults + tasks)
+  flatpak_apps/                   # Flathub applications (defaults + tasks)
   ghostwriter/tasks/main.yml      # Ghostwriter package from Ubuntu Universe
   yazi/tasks/main.yml             # Yazi repository, package, and previews
   zed/tasks/main.yml              # Zed editor for the desktop user
