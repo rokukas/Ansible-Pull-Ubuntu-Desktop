@@ -10,5 +10,6 @@ snap_packages:
   - onlyoffice-desktopeditors
   - sublime-text
   - keepassxc
+  - tldr
   - name: dbeaver-ce
     classic: true
