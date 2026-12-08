@@ -13,3 +13,5 @@ snap_packages:
   - tldr
   - name: dbeaver-ce
     classic: true
+  - name: certbot
+    classic: true
